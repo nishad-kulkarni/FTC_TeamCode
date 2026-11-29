@@ -1,6 +1,6 @@
 # FTC TeamCode - ZeroPoint Robotics
 
-Java code for the ZeroPoint Robotics FTC robot, written by Nishad Kulkarni (lead programmer). This is an FTC SDK TeamCode project; the OpModes are in `TeamCode/src/main/java/org/firstinspires/ftc/teamcode/`.
+Java code for the ZeroPoint Robotics FTC robot. This is an FTC SDK TeamCode project; the OpModes are in `TeamCode/src/main/java/org/firstinspires/ftc/teamcode/`.
 
 ## Robot hardware (as configured in code)
 | Hardware name | Part |
